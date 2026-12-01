@@ -1,6 +1,0 @@
-1. write a java program to read and display array elements and also print the array elements in reverse order
-2. write a java program to find sum and avg of all the array elements
-3. write a java program to find largest element in the array
-4. write a java program to find smallest element in the array
-5. write a java program to count even and odd numbers in the array
-6. write a java program to search an element in the given array
